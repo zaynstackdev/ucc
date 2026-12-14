@@ -8,7 +8,7 @@
 **OpenRouter, DeepSeek, Groq, NVIDIA NIM, Ollama, LM Studio** or any other API key.
 One small gateway on your Mac. No terminal setup, no Python, no Docker.
 
-[![Download for Mac](https://img.shields.io/badge/Download-ModelGate_1.0.0_for_Mac-6fa8ff?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/zaynstackdev/ucc/releases/latest/download/ModelGate-1.0.0-arm64.dmg)
+[![Download for Mac](https://img.shields.io/badge/Download-ModelGate_1.0.1_for_Mac-6fa8ff?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/zaynstackdev/ucc/releases/latest/download/ModelGate-1.0.1-arm64.dmg)
 [![Latest release](https://img.shields.io/github/v/release/zaynstackdev/ucc?style=for-the-badge&color=2b3448)](https://github.com/zaynstackdev/ucc/releases)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B_·_Apple_Silicon-2b3448?style=for-the-badge)](#requirements)
 [![Free](https://img.shields.io/badge/price-free-5fd08a?style=for-the-badge)](#is-it-free)
@@ -41,12 +41,12 @@ picked:
 
 ## Download
 
-**[⬇ ModelGate-1.0.0-arm64.dmg](https://github.com/zaynstackdev/ucc/releases/latest/download/ModelGate-1.0.0-arm64.dmg)** (12.6 MB),
+**[⬇ ModelGate-1.0.1-arm64.dmg](https://github.com/zaynstackdev/ucc/releases/latest/download/ModelGate-1.0.1-arm64.dmg)** (12.6 MB),
 signed with a Developer ID and notarized by Apple. Also on
 [zaynstack.com](https://zaynstack.com/apps/modelgate/download/).
 
 ```text
-sha256  d83809b558553d80a8d188c2d6b7768942161b4200e5ad54e41e9d1c9ce074f9  ModelGate-1.0.0-arm64.dmg
+sha256  183d171aef861be24ecfc194a642fae8f9ba1e796a099cf8e7eb3f32a2d0c08d  ModelGate-1.0.1-arm64.dmg
 ```
 
 | Platform | Status |

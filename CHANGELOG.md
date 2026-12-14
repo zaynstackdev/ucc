@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 (2026-12-14)
+
+- Requests to OpenRouter now carry ModelGate's name and page address, so OpenRouter can list
+  ModelGate in its app rankings. Nothing about you is added; a header you set on the provider
+  yourself still wins.
+
+Download: [ModelGate-1.0.1-arm64.dmg](https://github.com/zaynstackdev/ucc/releases/download/v1.0.1/ModelGate-1.0.1-arm64.dmg) · sha256 `183d171aef861be24ecfc194a642fae8f9ba1e796a099cf8e7eb3f32a2d0c08d`
+
 ## 1.0.0 (2026-12-14): Any model, inside Claude
 
 First public release.
