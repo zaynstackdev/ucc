@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Windows or Linux version
+    url: https://github.com/zaynstackdev/ucc/discussions
+    about: Tell us which system you need in Discussions.
+  - name: Support and privacy questions
+    url: https://zaynstack.com/apps/modelgate/support/
+    about: Guides, FAQ and how to reach us.

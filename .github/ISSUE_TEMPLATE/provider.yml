@@ -1,0 +1,17 @@
+name: Provider request
+description: Ask for a provider to be added to the list
+labels: [provider]
+body:
+  - type: input
+    id: name
+    attributes: { label: Provider name }
+    validations: { required: true }
+  - type: input
+    id: docs
+    attributes: { label: Link to its API docs }
+    validations: { required: true }
+  - type: dropdown
+    id: format
+    attributes:
+      label: API format
+      options: [OpenAI-compatible, Anthropic-compatible, Not sure]

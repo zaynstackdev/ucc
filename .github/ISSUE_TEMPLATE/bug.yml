@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in ModelGate doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Never paste an API key or your gateway token here."
+  - type: input
+    id: version
+    attributes: { label: ModelGate version, placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes: { label: macOS version, placeholder: "macOS 26.2" }
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app were you using?
+      options: [Claude Code, Claude Desktop, Codex, ModelGate itself]
+  - type: input
+    id: provider
+    attributes: { label: Provider and model, placeholder: "OpenRouter · z-ai/glm-5.3" }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps, and the error from ModelGate's Activity page.
+    validations: { required: true }
